@@ -229,6 +229,18 @@ alias lg="lazygit"
 alias ld="lazydocker"
 
 ############################################
+# Aliases Makefile.local
+############################################
+
+lmake() {
+  if [[ -f Makefile.local ]]; then
+    make -f Makefile.local "$@"
+  else
+    make "$@"
+  fi
+}
+
+############################################
 # SSH Agent: Auto-start + load keys if empty
 ############################################
 
